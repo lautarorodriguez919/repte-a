@@ -1,3 +1,6 @@
+# Imatge execució
+![programa](https://i.imgur.com/wCI5G2E.png)
+
 
 > Abra esta pagina en [https://lautarorodriguez919.github.io/repte-a/](https://lautarorodriguez919.github.io/repte-a/)
 
